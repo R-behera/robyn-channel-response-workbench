@@ -1,0 +1,15 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robyn-channel-response-workbench"
+version = "0.1.0"
+description = "Build a marketing science workbench for channel response curves, saturation effects, and scenario planning across spend mixes."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
